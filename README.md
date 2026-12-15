@@ -231,3 +231,9 @@ console/
 - **HTTPS only** for API calls (with an exception for Ollama on localhost).
 - **Web passwords are never seen by PC Console** — they stay in the browser; the console
   only reads the chat page.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
